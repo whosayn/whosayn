@@ -1,14 +1,13 @@
 # Hussein Faara
 
-**Senior Software Engineer · Developer infrastructure · C++ and Python**
+Senior software engineer at Schrödinger. I work on developer tools and high-performance systems, mostly in C++ and Python.
 
-I work on build infrastructure and high-performance systems in C++ and Python.
+I like the parts of software where a small design decision can affect every caller. Parsers, build systems, and native libraries tend to give me plenty of those.
 
-[Portfolio](https://husseinfaara.com/) · [Email](mailto:faarahussein@gmail.com)
+[Website](https://husseinfaara.com/) · [Email](mailto:faarahussein@gmail.com)
 
-## Open source
+### A few places to start
 
-- **RDKit C++ core.** Worked on compiler caching, parser error handling, and unnecessary vector copying. Proposed [pinpointing invalid SMARTS tokens](https://github.com/rdkit/rdkit/issues/8612) and [building molecular graphs from selected atoms](https://github.com/rdkit/rdkit/issues/8742).
-- **[rdkit_smiles](https://github.com/whosayn/rdkit_smiles)** explores how a C++ parser turns SMILES notation into molecular graphs.
-- **[sourceguard](https://github.com/whosayn/sourceguard)** catches prohibited patterns in code changes.
-- **[check-old-commit-date](https://github.com/whosayn/check-old-commit-date)** flags stale commit timestamps before commit.
+- **Developer tools** · [Sourceguard](https://github.com/whosayn/sourceguard) checks the lines a change adds, so teams can roll out new rules as they migrate existing code.
+- **C++ systems** · [RDKit graph extraction](https://github.com/rdkit/rdkit/pull/8743) shows how to copy a selected subgraph and remap its connections.
+- **Parser architecture** · The Sketcher migration went from [a new parser](https://github.com/schrodinger/sketcher/pull/166) to [the default implementation](https://github.com/schrodinger/sketcher/pull/186) and [removal of the legacy parser](https://github.com/schrodinger/sketcher/pull/187).
